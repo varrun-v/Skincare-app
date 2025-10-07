@@ -1,0 +1,16 @@
+{
+  "compilerOptions": {
+    "baseUrl": ".", // <--- Add this line
+    "paths": {
+      "@/*": ["./*"]
+    }
+  },
+  // You might also want to add 'include' and 'exclude' for better linting/intellisense
+  "include": [
+    "**/*.js",
+    "**/*.jsx",
+    "**/*.ts",  // If you mix JS and TS
+    "**/*.tsx"  // If you mix JS and TS
+  ],
+  "exclude": ["node_modules"]
+}

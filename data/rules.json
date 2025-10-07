@@ -1,0 +1,50 @@
+[
+  {
+    "skinType": "oily",
+    "conditions": {
+      "humidity": {
+        "min": 70
+      }
+    },
+    "recommendations": [
+      "Use a lightweight, gel-based moisturizer",
+      "Double cleanse to control oil"
+    ]
+  },
+  {
+    "skinType": "dry",
+    "conditions": {
+      "humidity": {
+        "max": 30
+      },
+      "temperature": {
+        "max": 15
+      }
+    },
+    "recommendations": [
+      "Use a rich moisturizer with ceramides",
+      "Avoid hot showers; keep them warm"
+    ]
+  },
+  {
+    "conditions": {
+      "uvIndex": {
+        "min": 6
+      }
+    },
+    "recommendations": [
+      "Apply broad-spectrum SPF 50 every 2 hours"
+    ]
+  },
+  {
+    "conditions": {
+      "airQuality": {
+        "max": 50
+      }
+    },
+    "recommendations": [
+      "Use antioxidant serum to fight pollution",
+      "Cleanse thoroughly at night"
+    ]
+  }
+]
